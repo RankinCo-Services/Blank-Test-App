@@ -1,14 +1,18 @@
-# Blank-Test-App
+# Blank Test App
 
-A minimal Hello World app.
+React + TypeScript Hello World app (Vite).
 
-## Run locally
-
-Open `index.html` in a browser, or serve with any static server:
+## Local development
 
 ```bash
-npx serve .
-# or: python3 -m http.server 8000
+npm install
+npm run dev
 ```
 
-Then visit http://localhost:3000 (or 8000).
+## Build
+
+```bash
+npm run build
+```
+
+Output is in `dist/`. Deployed as a static site on Render.
